@@ -17,13 +17,12 @@ include = [
 ]
 
 [dependencies.figment]
-version = "^0.10, >=0.10.12"
-features = ["parse-value"]
+version = "^0.11, >=0.11.0"
 
 [dev_dependencies.serde]
 version = "1"
 features = ["derive"]
 
 [dev_dependencies.figment]
-version = "^0.10, >=0.10.12"
+version = "^0.11, >=0.11.0"
 features = ["env", "test", "toml"]
